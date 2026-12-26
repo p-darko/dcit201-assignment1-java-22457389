@@ -26,6 +26,7 @@ public class MomoWallet {
             return false;
         }
         else {
+            this.balance += amount;
             this.transactionCount++;
             return true;
         }
