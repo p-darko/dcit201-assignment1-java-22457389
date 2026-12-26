@@ -22,5 +22,5 @@ public class Vehicle {
     public String getDetails(){
         return "Reg: " + getRegistrationNumber() + " " + "|" + " " + "Capacity: " + getCapacity();
     }
-
+    
 }
