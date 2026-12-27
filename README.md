@@ -1,10 +1,31 @@
 # dcit201-assignment1-java-22457389
 DCIT LAB ASSIGNMENT
-Name: Prince Boama-Darko
-Student ID: 22457389
-Link: https://github.com/p-darko/dcit201-assignment1-java-22457389
+a. Name: Prince Boama-Darko
+    Student ID: 22457389
+b. Link: https://github.com/p-darko/dcit201-assignment1-java-22457389
 
-OutPut for Question 1:
+c. Question 1
+cd q1-encapsulation
+javac *.java
+java WalletTest
+
+Question 2:
+cd q2-inheritance
+javac *.java
+java VehicleTest
+
+Question 3:
+cd q3-polymorphism
+javac *.java
+java PayrollTest
+
+Question 4:
+cd q4-abstraction
+javac *.java
+java NotificationTest
+
+
+d. OutPut for Question 1:
 Valid deposit: true
 Invalid deposit: false
 Valid withdrawal: true
@@ -56,7 +77,7 @@ SMS to 0559876543 scheduled for 2026-12-28 08:00
 Email to pboama-darko@ug.edu.gh scheduled for 2026-12-28 08:00
 SMS to 12345 scheduled for 2026-12-28 08:00
 
-Answer to Question 1 in your README:
+e. Answer to Question 1 in your README:
 The class has no setBalance() method because the balance should only change through deposit(), withdraw(), and transfer(), which make sure amounts are positive, verify the PIN, prevent overdrafts, enforce the GHS 5,000.00 daily limit, and keep 
 withdrawnToday and transactionCount updated. It has no getPin() method because the PIN is private security information that should only be checked inside the class rather than exposed where outside code could read or leak it. If balance were public, any code outside the class could set it to a negative or fake value, withdraw money without a PIN or enough funds, bypass the daily limit, and leave withdrawnToday and transactionCount out of sync with the actual balance.
 
@@ -83,3 +104,5 @@ Notification is abstract; cannot be instantiated:
 new Notification(...) didn't run because Notification is an abstract class, and you cannot create an object directly from an abstract class.
 
 Notification is an abstract class because all the notifications share the same basic stuff like recipient, message, and send(). Schedulable is an interface because only SMS and Email can be scheduled, while Push cannot.
+
+f. I used Gemini AI to help explain certain concepts like abstraction especially and to help correct certain unseen errors.
