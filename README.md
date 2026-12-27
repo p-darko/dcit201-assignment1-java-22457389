@@ -105,4 +105,4 @@ new Notification(...) didn't run because Notification is an abstract class, and 
 
 Notification is an abstract class because all the notifications share the same basic stuff like recipient, message, and send(). Schedulable is an interface because only SMS and Email can be scheduled, while Push cannot.
 
-f. I used Gemini AI to help explain certain concepts like abstraction especially and to help correct certain unseen errors.
+f. I used Gemini AI to help explain certain concepts like abstraction especially and to help explain why certain unseen errors came about.
