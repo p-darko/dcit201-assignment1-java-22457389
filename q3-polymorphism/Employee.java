@@ -24,7 +24,7 @@ public class Employee {
 
     @Override
     public String toString(){
-        return "Staff ID: " + "this.staffID" + " " + "Name: " + "this.name" + " " + "Role: " + getRole() + " " + "Pay: " + calculatePay();
+        return "Staff ID: " + this.staffId + " " + "Name: " + this.name + " " + "Role: " + getRole() + " " + "Pay: " + calculatePay();
     }
 
 
