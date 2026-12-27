@@ -1,3 +1,4 @@
+// Name: [Prince Boama-Darko] | Student ID: 22457389 | Question 3
 public class CommissionEmployee extends Employee {
     private double salesTotal;
     private double commissionRate;

@@ -1,3 +1,4 @@
+// Name: [Prince Boama-Darko] | Student ID: 22457389 | Question 1
 public class MomoWallet {
     private String ownerName;
     private final String phoneNumber;

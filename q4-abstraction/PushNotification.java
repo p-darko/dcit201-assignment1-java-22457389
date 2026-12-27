@@ -1,3 +1,4 @@
+// Name: [Prince Boama-Darko] | Student ID: 22457389 | Question 4
 public class PushNotification extends Notification {
     public PushNotification(String recipient, String message) {
         super(recipient, message);

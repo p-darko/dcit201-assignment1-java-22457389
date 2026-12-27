@@ -1,3 +1,4 @@
+// Name: [Prince Boama-Darko] | Student ID: 22457389 | Question 2
 public class VipBus extends IntercityBus {
     private boolean hasWifi;
 

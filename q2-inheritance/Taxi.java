@@ -1,3 +1,4 @@
+// Name: [Prince Boama-Darko] | Student ID: 22457389 | Question 2
 public class Taxi extends Vehicle {
     private boolean airConditioned;
     public Taxi(String reg, double baseFare, boolean airConditioned){
@@ -15,4 +16,5 @@ public class Taxi extends Vehicle {
        return super.getDetails() + " | A/C: " + (airConditioned ? "Yes" : "No");
 
     }
+   
 }

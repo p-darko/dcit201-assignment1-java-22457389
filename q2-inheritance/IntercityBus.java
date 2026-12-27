@@ -1,3 +1,4 @@
+// Name: [Prince Boama-Darko] | Student ID: 22457389 | Question 2
 public class IntercityBus extends Vehicle {
     private String company;
         public IntercityBus(String registrationNumber, int capacity, double baseFare, String company){

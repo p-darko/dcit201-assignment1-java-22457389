@@ -1,3 +1,4 @@
+// Name: [Prince Boama-Darko] | Student ID: 22457389 | Question 4
 public abstract class Notification {
     private final String recipient;
     private final String message;

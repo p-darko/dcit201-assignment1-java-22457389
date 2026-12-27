@@ -1,3 +1,4 @@
+// Name: [Prince Boama-Darko] | Student ID: 22457389 | Question 3
 public class Employee {
     private String name;
     private String staffId;

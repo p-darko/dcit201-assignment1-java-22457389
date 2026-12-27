@@ -1,3 +1,4 @@
+// Name: [Prince Boama-Darko] | Student ID: 22457389 | Question 2
 public class Trotro extends Vehicle {
     private String route;
         public Trotro(String registrationNumber, int capacity, double baseFare, String route) {
